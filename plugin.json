@@ -1,0 +1,17 @@
+{
+  "name": "pro-email-zero-communication-boundaries",
+  "displayName": "Achieving Inbox Zero and Setting Healthy Async Response Boundaries (Đạt trạng thái Inbox Zero và thiết lập ranh giới phản hồi Async)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-email-zero-communication-boundaries",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Achieving Inbox Zero and Setting Healthy Async Response Boundaries | Đạt trạng thái Inbox Zero và thiết lập ranh giới phản hồi Async - Triển khai quy trình phân loại email Inbox Zero",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-email-zero-communication-boundaries (Đạt trạng thái Inbox Zero và thiết lập ranh giới phản hồi Async) to my current task",
+    "Validate inputs and checklist for pro-email-zero-communication-boundaries"
+  ]
+}
